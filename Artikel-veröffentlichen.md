@@ -1,0 +1,16 @@
+Ein paar Punkte, welche man als Redakteur*in beachten sollte beim Veröffentlichen von Artikel in Informationspraxis:
+- Fahnen mit den Benennungen HTML, PDF, EPUB hochladen
+   - in dieser Reihenfolge
+   - bei der HTML-Fahen die Bilder als abhängige Dateien hochladen
+- URN ? DOI ?
+- Metadaten müssen kontrolliert und ggf. angepasst werden
+   - Abstract austauschen gegen den neuesten Abstract vom Markdown
+   - Schlagworte kontrollieren und ggf. austauschen
+   - Informationen zu den Autor*innen kontrollieren und ggf. Institution eintragen oder ORCID-Authentifizierung anfordern
+   - Texte bei Rechte oder Typ können ungewollterweise auch auf der Artikelseite erscheinen und müssen dann gelöscht werden
+- Literaturhinweise aus dem Markdown hochladen, zuvor aber ein paar Anpassungen durchführen
+   - Anker am Anfang löschen
+   - kein escapen von Klammern oder ähnlichen (nach `\` suchen)
+   - URLs dürfen nicht in `<...>` auftreten sondern direkt
+   - auf jeder Zeile eine neue Referenz
+- Zur Veröffentlichung vorsehen und zum Heft zuordnen, Veröffentlichungsdatum kontrollieren
