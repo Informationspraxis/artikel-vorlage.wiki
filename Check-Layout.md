@@ -3,7 +3,25 @@
 ## Titel
 
 - Untertitel mit ":" vom Titel trennen (in der YAML-Datei packt man dann am Einfachsten den Titel sowie englischsprachigen Titel in Anführungszeichen, z.B. `"Titel: Untertitel"`)
+
+## Text
+
 - Anführungszeichen vereinheitlichen: im Markdown muss man einfach immer konsequent die doppelten Anführungszeichen `"` verwenden und dies wird dann im PDF automatisch in die deutschen Variante “...” verwandelt (ebenso bei einfachen Anführungszeichen)
 
+## Überschriften
+
+- Am Einfachsten kann man die korrekte Überschriftentiefe über das erzeugte Inhaltsverzeichnis kontrollieren. Beispielsweise deuten 0 in der Nummerierung darauf hin, dass eine Stufe fälschlicherweise übersprungen wurde.
+
+## Zitationen und Literaturverzeichnis
+
+- Zitationen im Text als Autor(nachname)-Jahr; ab 3 Autoren nur den ersten angeben mit "u. a." (die genaue Form ist vorgeschrieben, aber sollte konsistent sein)
+- Einträge im Literaturverzeichnis
+   - Autoren immer Nachname, Vorname; mehrere Autoren ebenfalls mit Komma trennen; zwei Autoren mit & verbinden
+   - Name des Journals / übergeordneten Werkes kursiv gesetzt
+   - DOI als https-URL schreiben bzw. URL hinzufügen
+   - Keine Abkürzungen verwenden
+- Keine Kapitälchen oder durchgehende Großschreibung für egal was
+- Weitere Details: https://journals.ub.uni-heidelberg.de/index.php/ip/about/submissions#Zitierstil
+- interne Anker in MD als `[]{#Name .anchor}` im Literaturverzeichnis setzen und über `[...](#Name)` in der Zitation darauf verweisen
 
 tbc
