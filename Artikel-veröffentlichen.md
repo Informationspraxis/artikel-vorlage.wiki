@@ -2,7 +2,11 @@ Ein paar Punkte, welche man als Redakteur*in beachten sollte beim Veröffentlich
 - Fahnen mit den Benennungen HTML, PDF, EPUB hochladen
    - in dieser Reihenfolge
    - bei der HTML-Fahen die Bilder als abhängige Dateien hochladen
-- URN ? DOI ?
+- DOI
+    - Werkzeuge -> Import/Export -> DataCite-Export/Registrierungs-Plugin -> Artikel
+    - nicht registrierte Artikel markieren und den Haken bei "XML vor Export und Registrierung validieren" ganz unten entfernen
+    - Registrieren
+- URN (wird seit 2021 nicht mehr von der UB Heidelberg angeboten)
 - Metadaten müssen kontrolliert und ggf. angepasst werden
    - Abstract austauschen gegen den neuesten Abstract vom Markdown
    - Schlagworte kontrollieren und ggf. austauschen
