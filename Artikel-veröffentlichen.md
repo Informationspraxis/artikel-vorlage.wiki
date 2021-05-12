@@ -1,3 +1,28 @@
+## Veröffentlichen eines Preprints im Open Peer Review
+
+1. Redaktionelle Durchsicht und ggf. Klärung von prinzipiell kritischen Punkten (Bildrechte, kein zusammenhängender Text etc.)
+2. Für eine Veröffentlichung muss sich die Einreichung im Produktionsschritt (oder Copyediting) befinden. Daher muss man die anderen Schritte zuerst durchklicken oder am Einfachsten ist es direkt in den Schritt Lekktorat zu gehen und dort auf "Zur Herstellung senden" anklicken (im folgenden Dialog keine E-Mail Benachrichtung und keine Dateien auswählen)
+3. Im Produktionsschritt auf "Zur Veröffentlichung vorsehen" klicken
+4. Metadaten müssen kontrolliert und ggf. angepasst werden
+   - Sind Titel, Untertitel und Präfix korrekt in die entsprechend Felder aufgetrennt?
+   - Sind Abstract, Beitragende mit den im Manuskript genannten identisch?
+   - Schlagworte fehlen teilweise, aber dies kann man auch nach dem Peer Review dann übertragen
+   - Sind die optionalen Metadaten-Felder wie Typ, Quelle, Rechte, Unterstützung leer oder sinnvoll genutzt?
+   - Die Literaturhinweise braucht es für das Peer Review noch nicht und können dann später ergänzt werden.
+5. DOI zuweisen / DOI noch nicht zuweisen???
+6. PDF-Fahne hochladen und als "PDF (Preprint)" benennen (die anderen Formate benötigt man für das Peer Review noch nicht)
+7. Zu einer Ausgabe zuordnent, wobei er standardmässig sowieso scheinbar die aktuelle Ausgabe nimmt, so dass dies evt. auch überflüssig ist
+8. Vorschau ansehen und genau kontrollieren
+9. Auf "Zur Veröffentlichung vorsehen" klicken
+
+Für den Hypothesis-Link geht man dann zu dem veröffentlichten Preprint und benötigt den PDF-Link. Achtung: Dies muss direkt das PDF ohne ein OJS-Frame anzeigen, d.h. man klickt zuerst auf die PDF-Fahne und dann dort nochmals auf "Herunterladen". Diesen PDF-Link schaltet man dann einfach das Präfix "https://via.hypothes.is/" davor, z.B. https://via.hypothes.is/https://journals.ub.uni-heidelberg.de/index.php/ip/article/download/74406/68553/207413
+. Damit kann man dann einen Blogbeitrag erstellen.
+
+
+
+
+## Weiteres
+
 Ein paar Punkte, welche man als Redakteur*in beachten sollte beim Veröffentlichen von Artikel in Informationspraxis:
 - Fahnen mit den Benennungen HTML, PDF, EPUB hochladen
    - in dieser Reihenfolge
