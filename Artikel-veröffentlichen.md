@@ -16,7 +16,7 @@
 9. Vorschau ansehen und genau kontrollieren
 10. Auf "Zur Veröffentlichung vorsehen" klicken
 
-Für den Hypothesis-Link geht man dann zu dem veröffentlichten Preprint und benötigt den PDF-Link. Achtung: Dies muss direkt das PDF ohne ein OJS-Frame anzeigen, d.h. man klickt zuerst auf die PDF-Fahne und dann dort nochmals auf "Herunterladen". Diesen PDF-Link schaltet man dann einfach das Präfix "https://via.hypothes.is/" davor, z.B. https://via.hypothes.is/https://journals.ub.uni-heidelberg.de/index.php/ip/article/download/74406/68553/207413
+Für den Hypothesis-Link geht man dann zu dem veröffentlichten Preprint und benötigt den PDF-Link. Achtung: Dies muss direkt das PDF ohne ein OJS-Frame anzeigen, d.h. man klickt zuerst auf die PDF-Fahne und dann dort nochmals auf "Herunterladen". Diesen PDF-Link schaltet man dann einfach das Präfix `https://via.hypothes.is/` davor, z.B. https://via.hypothes.is/https://journals.ub.uni-heidelberg.de/index.php/ip/article/download/74406/68553/207413
 . Damit kann man dann einen Blogbeitrag erstellen.
 
 
