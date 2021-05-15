@@ -10,9 +10,9 @@
    - Schlagworte fehlen teilweise, aber dies kann man auch nach dem Peer Review dann übertragen
    - Sind die optionalen Metadaten-Felder wie Typ, Quelle, Rechte, Unterstützung leer oder sinnvoll genutzt?
    - Die Literaturhinweise braucht es für das Peer Review noch nicht und können dann später ergänzt werden.
-6. DOI zuweisen / DOI noch nicht zuweisen???
-7. PDF-Fahne hochladen und als "PDF (Preprint)" benennen (die anderen Formate benötigt man für das Peer Review noch nicht)
-8. Zu einer Ausgabe zuordnent, wobei er standardmässig sowieso scheinbar die aktuelle Ausgabe nimmt, so dass dies evt. auch überflüssig ist
+6. DOI zuweisen (muss ggf. dann im Anschluss noch registriert werden)
+7. PDF-Fahne hochladen und als `PDF (Preprint)` benennen (die anderen Formate benötigt man für das Peer Review noch nicht)
+8. Zu einer Ausgabe zuordnen, wobei er standardmässig sowieso scheinbar die aktuelle Ausgabe nimmt, so dass dies evt. auch überflüssig ist. In dem gleichen Abschnitt kann aber dann auch die korrekte Kategorie `Preprints` gewählt werden.
 9. Vorschau ansehen und genau kontrollieren
 10. Auf "Zur Veröffentlichung vorsehen" klicken
 
