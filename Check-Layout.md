@@ -12,6 +12,11 @@
 
 - Am Einfachsten kann man die korrekte Überschriftentiefe über das erzeugte Inhaltsverzeichnis kontrollieren. Beispielsweise deuten 0 in der Nummerierung darauf hin, dass eine Stufe fälschlicherweise übersprungen wurde.
 
+## Bilder
+
+- Werden Bilder an eine passende Stelle geschoben? Ggf. Bild im Text verschieben oder auch etwas kleiner machen mit `![](./media1.png){ width=50% }`
+- Sind Bildunterschriften konsequent genutzt worden und im Fließtext mit Verweisen dazu gearbeitet worden?
+
 ## Zitationen und Literaturverzeichnis
 
 - Zitationen im Text als Autor(nachname)-Jahr; ab 3 Autoren nur den ersten angeben mit "u. a." (die genaue Form ist vorgeschrieben, aber sollte konsistent sein)
