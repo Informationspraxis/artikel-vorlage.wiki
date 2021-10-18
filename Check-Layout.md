@@ -6,7 +6,7 @@
 
 ## Text
 
-- Anführungszeichen vereinheitlichen: im Markdown muss man einfach immer konsequent die doppelten Anführungszeichen `"` verwenden und dies wird dann im PDF automatisch in die deutschen Variante “...” verwandelt (ebenso bei einfachen Anführungszeichen)
+- Anführungszeichen vereinheitlichen: im Markdown muss man einfach immer konsequent die doppelten Anführungszeichen `"` verwenden und dies wird dann im PDF automatisch in die deutschen Variante “...” verwandelt (ebenso bei einfachen Anführungszeichen). Eine Suche nach `„` und Ersetzung dieser Variante durch `"` sollte man immer mal standardmäßig machen.
 
 ## Überschriften
 
