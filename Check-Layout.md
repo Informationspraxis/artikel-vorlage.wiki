@@ -4,6 +4,16 @@
 
 - Untertitel mit ":" vom Titel trennen (in der YAML-Datei packt man dann am Einfachsten den Titel sowie englischsprachigen Titel in Anführungszeichen, z.B. `"Titel: Untertitel"`)
 
+## Abstract
+
+- Abstracts mit mehreren Absätzen müssen in der YAML-Datei mit einem `|`eingeleitet werden, z.B.
+```yml
+abstract: |
+    Erster Absatz.
+
+    Zweiter Absatz.
+```
+
 ## Text
 
 - Anführungszeichen vereinheitlichen: im Markdown muss man einfach immer konsequent die doppelten Anführungszeichen `"` verwenden und dies wird dann im PDF automatisch in die deutschen Variante “...” verwandelt (ebenso bei einfachen Anführungszeichen). Eine Suche nach `„`, `“`, `”`  und Ersetzung dieser Varianten durch `"` sollte man immer mal standardmäßig machen.
